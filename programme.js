@@ -1,36 +1,57 @@
-// Загружаем данные о программе и её участниках.
+
 fetch("programme.json")
   .then(response => response.json())
-  .then(({ program, people }) => {
-    // Название программы — в заголовок вкладки браузера и в заголовок страницы.
-    document.title = program.title;
-    document.querySelector("#program-title").textContent = program.title;
-    // textContent вставляет именно текст, а не HTML — это безопасно.
-    document.querySelector("#program-description").textContent = program.description;
-    document.querySelector("#program-details").textContent = program.details;
-    document.querySelector("#programUrl").href = program.programUrl;
+  .then(({ programme, student, people }) => {
+    // 1. Данные о программе
+    document.title = programme.title;
+    document.querySelector(".programmename").textContent = programme.title;
+    document.querySelector(".programmedescription").textContent = programme.description;
+    document.querySelector(".programmesite").href = programme.programUrl;
 
-    // Для каждого участника строим HTML-карточку, склеиваем и вставляем в контейнер.
-    document.querySelector("#people-list").innerHTML = people
+
+    document.querySelector(".student").innerHTML = student
       .map(person => `
-       <div class="col-md-6 col-lg-4">
-                <div class="card h-100  text-center p-4">
-                    <img src="Ursul.webp" class="rounded-circle mx-auto mb-3" alt="Program Director" style="width: 120px; height: 120px; object-fit: cover;">
-                   
-                    
-                    <h5 class="card-title">Ursul Natalia Valeryevna</h5>
-                    <p class="text-muted small mb-2">Academic Supervisor</p>
-                   
-                   
-                    <p class="card-text mb-3">
-                        <a href="mailto:nursul@hse.ru">nursul@hse.ru</a>
-                    </p>
-            
-                    <a href="https://www.hse.ru/en/org/persons/133062680/" target="_blank" class="btn btn-primary w-100 mt-auto">View Profile</a>
-                </div>
-            </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 text-center p-4 shadow-sm">
+          <img src="${person.photo}" class="rounded-circle mx-auto mb-3" alt="${person.alt}" style="width: 150px; height: 150px; object-fit: cover;">
+          
+          <h4 class="card-title">${person.name}</h4>
+          
+          <p class="card-text mb-3">
+        
+            <a href="mailto:${person.email}">${person.email}</a>
+          </p>
+          
+          <div class="d-flex justify-content-center gap-2 mt-auto">
+        
+            <a href="${person.test1}" target="_blank" class="btn btn-primary w-50">Test 1</a>
+            <a href="${person.test2}" target="_blank" class="btn btn-primary w-50">Test 2</a>
+          </div>
+        </div>
+      </div>
+      `)
+      .join("");
+
+
+    document.querySelector(".staff-container").innerHTML = people
+      .map(person => `
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 text-center p-4 shadow-sm">
+          <img src="${person.photo}" class="rounded-circle mx-auto mb-3" alt="${person.alt}" style="width: 120px; height: 120px; object-fit: cover;">
+          
+          <h5 class="card-title">${person.name}</h5>
+          
+          <p class="text-muted small mb-3">${person.role}</p>
+          
+          <p class="card-text mb-3">
+
+            <a href="mailto:${person.email}">${person.email}</a>
+          </p>
+          
+          <a href="${person.siteUrl}" target="_blank" class="btn btn-primary w-100 mt-auto">View Profile</a>
+        </div>
+      </div>
       `)
       .join("");
   })
-  // Если загрузить файл или обработать данные не удалось, выводим ошибку в консоль.
   .catch(error => console.error("Не удалось загрузить данные программы:", error));

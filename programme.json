@@ -1,0 +1,34 @@
+{
+  "programme": {
+    "title": "Texts, languages, and digital tools",
+    "description": "The programme combines the traditions of philology and linguistics with modern technologies, offering students a unique opportunity to master skills in demand in the digital age. Programme graduates gain in-depth knowledge of textual studies, language and their role in culture, as well as practical skills to create and promote language products in the digital environment.",
+    "programmeUrl": "https://spb.hse.ru/en/ba/tld/"
+      },
+    "student":   {
+      "name": "Mavlina Liya Nailevna",
+      "email": "linamavlina@edu.hse.ru",
+      "photo": "student.jpg",
+      "alt": "Фото студента",
+      "test1": "https://github.com/liyamavlina/Test1",
+      "test2": "https://github.com/liyamavlina/Test-2"
+    },
+  "people": [
+  
+    {
+     "role": "Academic Supervisor",
+      "name": "Ursul Natalia Valeryevna",
+      "email": "nursul@hse.ru",
+      "photo": "Ursul.webp",
+      "alt": "Фото руководителя программы",
+      "siteUrl": "https://www.hse.ru/en/org/persons/133062680/"
+    },
+    {
+      "role": "Programme Manager",
+      "name": "Sokolova Evgeniya Vladislavovna",
+      "email": "evsokolova@hse.ru",
+      "photo": "Manager.png",
+      "alt": "Фото менеджера программы",
+      "siteUrl": "https://www.hse.ru/en/org/persons/1098196003"
+    }
+  ]
+}
