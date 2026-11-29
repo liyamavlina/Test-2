@@ -17,7 +17,7 @@ fetch("cats.json")
                     <div class="card-body">
                         <h5 class="card-title">${cat.name}</h5>
                         <p class="card-text text-muted flex-grow-1">${cat.description}</p>
-                        <a href="#" class="btn btn-primary w-100 mt-auto">Meet me</a>
+                        <a href="form.html" class="btn btn-primary w-100 mt-auto">Meet me</a>
                     </div>
                 </div>
             </div>
