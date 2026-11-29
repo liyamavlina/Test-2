@@ -7,10 +7,10 @@
     "student":   {
       "name": "Mavlina Liya Nailevna",
       "email": "linamavlina@edu.hse.ru",
-      "photo": "student.jpg",
+      "photo": "images/Jasi.jpg",
       "alt": "Фото студента",
-      "test1": "https://github.com/liyamavlina/Test1",
-      "test2": "https://github.com/liyamavlina/Test-2"
+      "test1":  "https://liyamavlina.github.io/Test1",
+      "test2": "https://liyamavlina.github.io/Test-2"
     },
   "people": [
   
@@ -18,7 +18,7 @@
      "role": "Academic Supervisor",
       "name": "Ursul Natalia Valeryevna",
       "email": "nursul@hse.ru",
-      "photo": "Ursul.webp",
+      "photo": "images/Ursul.webp",
       "alt": "Фото руководителя программы",
       "siteUrl": "https://www.hse.ru/en/org/persons/133062680/"
     },
@@ -26,7 +26,7 @@
       "role": "Programme Manager",
       "name": "Sokolova Evgeniya Vladislavovna",
       "email": "evsokolova@hse.ru",
-      "photo": "Manager.png",
+      "photo": "images/Manager.png",
       "alt": "Фото менеджера программы",
       "siteUrl": "https://www.hse.ru/en/org/persons/1098196003"
     }

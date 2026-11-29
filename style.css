@@ -50,6 +50,7 @@
         padding: 60px 50px;
         gap: 80px;
         margin-left: 5%;
+        flex-direction: column;
     }
 
     .text-content {
@@ -83,6 +84,14 @@
     .cta-buttons {
         display: flex;
         gap: 15px;
+        flex-wrap: wrap;
+    }
+    .section2 {
+        padding: 0;
+    }
+    .section2 p{
+
+        width: 110%;
     }
 
     .btn-primary, .btn-secondary {
@@ -178,7 +187,8 @@
     }
 
     input[type="text"],
-    input[type="email"],
+    input[type="email"], 
+    input[type="number"], 
     select,
     textarea {
         width: 100%;
@@ -191,6 +201,7 @@
 
     input[type="text"],
     input[type="email"],
+    input[type="number"], 
     select,
     textarea {
         outline: none;
