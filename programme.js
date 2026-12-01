@@ -1,7 +1,7 @@
-
+//fetch чтобы подтянуть данные из json
 fetch("programme.json")
-  .then(response => response.json())
-  .then(({ programme, student, people }) => {
+  .then(response => response.json())  //когда загрузится файл, прочитать в  json
+  .then(({ programme, student, people }) => {   //разбить на 3 части
     // 1. Данные о программе
     document.title = programme.title;
     document.querySelector(".programmename").textContent = programme.title;
@@ -40,4 +40,4 @@ fetch("programme.json")
       `)
       .join("");
   })
-  .catch(error => console.error("Не удалось загрузить данные программы:", error));
+  .catch(error => console.error("Не удалось загрузить данные программы:", error));   //catch это если не удалось загрузить файл
